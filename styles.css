@@ -1,58 +1,51 @@
 body {
     background: black;
     font-family: 'Roboto', sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
 }
-
 .post {
     background: white;
     width: 400px;
     margin: auto;
     margin-top: 40px;
-    
-}   
-.post-header {
+}
+.post-header{
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px;
+} 
+.left-header { display: flex;
+
 }
-.left-icons {
-    display: flex;
-} 
-.logo {
-    font-size: 25px;
-    margin-right: 10px;
-    color: black;
-} 
-.username {
+.logo{ font-size: 25px;
+margin-right: 10px;
+}
+.username{ 
     flex-grow: 1;
     color: black;
-    font-size: 14px;
+font-size: 14px;
 }
-.menu {
-    font-size: 20px;
-} 
-.post-image {
-    width: 50%;
+.menu { font-size: 20px;}
+
+.post-image{
+    width: 100%;
 }
-.post-icons {
+.post-icons{
     display: flex;
     justify-content: space-between;
-    padding: 10px;
-    font-size: 20px;
+    padding:10px;
+    font-size:20px;
 }
 .left-icons {
+    margin-right: 10px;
     display: flex;
     gap: 15px;
 }
-.right-icons {
+
+.right-icons{ 
     display: flex;
 }
-.post-body {
+.postbody{
     padding: 10px;
     font-size: 14px;
 }
